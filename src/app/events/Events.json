@@ -6,6 +6,13 @@
     "__Comment_2": "Add all events in sorted order.(Add new events at the beginning of an array.)",
     "Events": [
         {
+            "title": "AI Governance: AI can build the pieces. Who decides how they fit?",
+            "image": "/assets/events/AI Governance.jpeg",
+            "description": "IT Undergraduate Dinadi Perera discusses AI governance and who decides how the pieces AI builds fit together.",
+            "date": "24th December 2026",
+            "speaker": "Dinadi Perera"
+        },
+        {
             "title": "The Hidden Cost of AI: What Happens Behind Every Prompt?",
             "image": "/assets/events/Hidden Cost of AI.jpeg",
             "description": "IT Undergraduate D.B. Sehansa Dewlini explores the hidden costs of AI and what happens behind the scenes of every prompt.",
